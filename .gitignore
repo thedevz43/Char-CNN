@@ -1,0 +1,37 @@
+# Dataset (too large for GitHub — download separately)
+malicious_phish.csv
+*.csv
+
+# Trained weights
+weights/
+*.h5
+*.pkl
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+
+# Virtual environment
+.venv/
+venv/
+ENV/
+
+# Temp / scratch files
+_*.py
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
